@@ -1,7 +1,6 @@
 * [[Arduino nano]]
 * Dust sensor [[DSM501]] 
-* Principal schematics: https://github.com/Shden/ShHarbor/blob/master/docs/schematics.pdf
- * Transformer to replace: https://github.com/Shden/ShHarbor/blob/master/docs/transformer.pdf
+* Principal schematics: https://github.com/Shden/ShHarbor/blob/master/hoodControl/docs/schematics.pdf
 
 ## Подключение проводов к [[Arduino nano]]
 ### Серый разъем (папа)
