@@ -6,3 +6,4 @@
  * Slope: 29.846170 mV/%RH
 * Useful decouple schematics: 
 ![](http://www.benuks.ru/walpers/sh_jek_simistor.jpg)
+* DS1820 datasheet: http://pdfserv.maximintegrated.com/en/ds/DS18S20.pdf
