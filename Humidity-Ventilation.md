@@ -1,3 +1,5 @@
+* Current schematics:
+![](https://github.com/Shden/ShHarbor/blob/master/bathVentilation/doc/schematic.png?raw=true)
 * Humidity Sensor:
  * Model: HIH-4000-003
  * Datasheet: http://lib.chipdip.ru/179/DOC000179697.pdf
