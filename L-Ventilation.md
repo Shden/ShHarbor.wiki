@@ -1,7 +1,7 @@
 ## UART connection
-* White
-* Green
-* Red
-* Black
+* White (TxD)
+* Green (RxD)
+* Red (VCC)
+* Black (GND)
 
 ![](https://github.com/Shden/ShHarbor/blob/EMA/lavatoryVentilation/doc/board.jpg)
