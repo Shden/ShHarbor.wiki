@@ -7,4 +7,4 @@
 ![](https://github.com/Shden/ShHarbor/blob/EMA/lavatoryVentilation/doc/board.jpg)
 
 ## Dimensions
-64 x 60 x 22
+64.0 x 60.0 x 22.0
