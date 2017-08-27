@@ -19,3 +19,17 @@ DHCP address: `192.168.1.80`
 ## Schematics
 
 ![](https://github.com/Shden/ShHarbor/blob/master/bathFloor/doc/bathfloor.png)
+
+## API
+
+### Status
+
+To get current thermostat status:
+
+```curl http://192.168.1.80/Status```
+
+### Temperature control
+
+To update target temperature to 28.17 celsius:
+
+```curl -X PUT http://192.168.1.80/TargetTemperature?temp=28.17```
