@@ -1,0 +1,17 @@
+# ESP8266 Floor Thermostat
+
+## DS1820 lines
+
+```
+Red     DQ/Data
+Blue    GND
+Green   VCC
+```
+
+See DS1820 sensor [picture](https://github.com/Shden/ShHarbor/blob/master/bathFloor/doc/IMG_1496.JPG).
+
+## Networking
+
+MAC address: `18:fe:34:dd:28:c6`
+
+DHCP address: `192.168.1.80`
