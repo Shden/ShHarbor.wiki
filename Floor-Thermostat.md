@@ -33,3 +33,9 @@ To get current thermostat status:
 To update target temperature to 28.17 celsius:
 
 ```curl -X PUT http://192.168.1.80/TargetTemperature?temp=28.17```
+
+## Monitoring and flashing
+
+![](https://github.com/Shden/ShHarbor/blob/master/bathFloor/doc/IMG_2486.JPG)
+
+![](https://github.com/Shden/ShHarbor/blob/master/bathFloor/doc/IMG_2487.JPG)
