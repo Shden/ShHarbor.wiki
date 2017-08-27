@@ -15,3 +15,7 @@ See DS1820 sensor [picture](https://github.com/Shden/ShHarbor/blob/master/bathFl
 MAC address: `18:fe:34:dd:28:c6`
 
 DHCP address: `192.168.1.80`
+
+## Schematics
+
+![](https://github.com/Shden/ShHarbor/blob/master/bathFloor/doc/bathfloor.png)
