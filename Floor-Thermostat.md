@@ -1,6 +1,8 @@
 # ESP8266 Floor Thermostat
 
-## DS1820 lines
+## Connectors
+
+### DS1820 lines
 
 ```
 Red     DQ/Data
@@ -9,6 +11,10 @@ Green   VCC
 ```
 
 See DS1820 sensor [picture](https://github.com/Shden/ShHarbor/blob/master/bathFloor/doc/IMG_1496.JPG).
+
+### Programming lines
+
+See [draft here](https://github.com/Shden/ShHarbor/blob/master/bathFloor/doc/IMG_20170828_0001.jpg).
 
 ## Networking
 
