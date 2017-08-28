@@ -14,7 +14,7 @@ See DS1820 sensor [picture](https://github.com/Shden/ShHarbor/blob/master/bathFl
 
 ### Programming lines
 
-See [draft here](https://github.com/Shden/ShHarbor/blob/master/bathFloor/doc/IMG_20170828_0001.jpg) and also picture below.
+See [draft here](https://github.com/Shden/ShHarbor/blob/master/bathFloor/doc/IMG_20170828_0001.jpg) and also picture [below](https://github.com/Shden/ShHarbor/wiki/Floor-Thermostat#monitoring-and-flashing).
 
 ## Networking
 
