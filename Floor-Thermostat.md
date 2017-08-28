@@ -1,4 +1,4 @@
-# ESP8266 Floor Thermostat
+# ESP8266 thermostat
 
 ## Connectors
 
