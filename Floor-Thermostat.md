@@ -10,6 +10,8 @@ Blue    GND
 Green   VCC
 ```
 
+Connecting to the board: GRB from board side to centre.
+
 See DS1820 sensor [picture](https://github.com/Shden/ShHarbor/blob/master/bathFloor/doc/IMG_1496.JPG).
 
 ### Programming lines
