@@ -2,7 +2,7 @@
 
 ## Connectors
 
-### DS1820 lines
+### 1-Wire (DS1820) lines
 
 ```
 Red     DQ/Data
