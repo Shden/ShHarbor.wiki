@@ -5,3 +5,4 @@ Welcome to the ShHarbor wiki!
 * [[L Ventilation]]
 * [[Video Monitoring]]
 * [[Floor Thermostat]]
+* [[Bedroom Thermostat]]
