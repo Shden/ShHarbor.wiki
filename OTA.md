@@ -1,0 +1,1 @@
+http://192.168.1.200/firmware/ShHarbor/thermostat/version.info
