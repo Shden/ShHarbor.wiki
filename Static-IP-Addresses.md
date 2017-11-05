@@ -1,1 +1,3 @@
-* 
+* [[Bathroom Floor Thermostat]] 192.168.1.80
+* [[Bedroom Thermostat]] 192.168.1.181
+* [[Video Monitoring]]
