@@ -6,3 +6,4 @@ Welcome to the ShHarbor wiki!
 * [[Video Monitoring]]
 * [[Bathroom Floor Thermostat]]
 * [[Bedroom Thermostat]]
+* [[Static IP Addresses]]
