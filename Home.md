@@ -7,3 +7,4 @@ Welcome to the ShHarbor wiki!
 * [[Bathroom Floor Thermostat]]
 * [[Bedroom Thermostat]]
 * [[Static IP Addresses]]
+* [[Switch]]
