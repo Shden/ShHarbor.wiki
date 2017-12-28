@@ -26,7 +26,7 @@ DHCP address: `192.168.1.80`
 
 ## Schematics
 
-![](https://github.com/Shden/ShHarbor/blob/master/bathFloor/doc/bathfloor.png)
+![](https://github.com/Shden/ShHarbor/blob/master/thermostat/doc/bathfloor.png)
 
 ## API
 
@@ -44,6 +44,6 @@ To update target temperature to 28.17 celsius:
 
 ## Monitoring and flashing
 
-![](https://github.com/Shden/ShHarbor/blob/master/bathFloor/doc/IMG_2486.JPG)
+![](https://github.com/Shden/ShHarbor/blob/master/thermostat/doc/IMG_2486.JPG)
 
-![](https://github.com/Shden/ShHarbor/blob/master/bathFloor/doc/IMG_2487.JPG)
+![](https://github.com/Shden/ShHarbor/blob/master/thermostat/doc/IMG_2487.JPG)
